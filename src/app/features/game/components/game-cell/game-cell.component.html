@@ -1,0 +1,7 @@
+<button
+  type="button"
+  class="game-cell"
+  [class.game-cell_active]="active"
+  [attr.aria-label]="'Cell ' + (cell + 1)"
+  (click)="onClick()"
+></button>

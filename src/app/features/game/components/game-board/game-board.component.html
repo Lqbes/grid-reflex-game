@@ -1,0 +1,11 @@
+<section class="game-board">
+  <ng-container *ngIf="state$ | async as state">
+    <app-game-cell
+      *ngFor="let cell of cells; trackBy: trackByCellId"
+      [cell]="cell"
+      [active]="state.activeCell === cell"
+      (cellSelected)="onCellSelected($event)"
+    >
+    </app-game-cell>
+  </ng-container>
+</section>

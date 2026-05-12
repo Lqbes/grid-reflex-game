@@ -1,0 +1,6 @@
+<ng-container *ngIf="state$ | async as state">
+  <section class="game-status">
+    <div class="info"><strong>Status:</strong> {{ state.gameStatus }}</div>
+    <div class="info"><strong>Reaction window:</strong> {{ state.time }} ms</div>
+  </section>
+</ng-container>

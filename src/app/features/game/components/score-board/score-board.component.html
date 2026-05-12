@@ -1,0 +1,13 @@
+<ng-container *ngIf="state$ | async as state">
+  <section class="scoreboard">
+    <div class="card">
+      <span class="label">Player</span>
+      <span class="player">{{ state.playerScore }}</span>
+    </div>
+
+    <div class="card">
+      <span class="label">Computer</span>
+      <span class="computer">{{ state.computerScore }}</span>
+    </div>
+  </section>
+</ng-container>

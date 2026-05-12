@@ -1,0 +1,33 @@
+$tablet-breakpoint: 900px;
+$mobile-breakpoint: 480px;
+
+.game-board {
+  --board-size: 10;
+  --cell-gap: 0.45rem;
+  display: grid;
+  grid-template-columns: repeat(var(--board-size), minmax(0, 1fr));
+  gap: var(--cell-gap);
+
+  width: min(72vmin, 31rem);
+  aspect-ratio: 1 / 1;
+  padding: 0.4rem;
+  margin: 0 auto;
+  border-radius: 1rem;
+  background: transparent;
+}
+
+@media (max-width: $tablet-breakpoint) {
+  .game-board {
+    --cell-gap: 0.4rem;
+    width: min(90vw, 30rem);
+    padding: 0.3rem;
+  }
+}
+
+@media (max-width: $mobile-breakpoint) {
+  .game-board {
+    --cell-gap: 0.3rem;
+    width: min(94vw, 24rem);
+    padding: 0.2rem;
+  }
+}

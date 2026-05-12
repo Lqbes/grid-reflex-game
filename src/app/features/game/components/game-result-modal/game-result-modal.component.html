@@ -1,0 +1,18 @@
+<ng-container *ngIf="state$ | async as state">
+  <section
+    *ngIf="state.gameStatus === 'isFinished'"
+    class="game-result-modal"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div class="content">
+      <h2>Game Over</h2>
+      <p class="winner">
+        Winner: {{ state.gameWinner }}
+      </p>
+      <p>Player: {{ state.playerScore }}</p>
+      <p>Computer: {{ state.computerScore }}</p>
+      <button type="button" (click)="onPlayAgain()">Play again</button>
+    </div>
+  </section>
+</ng-container>

@@ -1,0 +1,34 @@
+.game-status {
+  display: flex;
+  padding: 1rem;
+  border: 1px solid #fff;
+  border-radius: 1rem;
+
+  .info {
+    margin-right: 0.9375rem;
+    color: #fff;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .game-status {
+    flex-wrap: wrap;
+    gap: 0.4rem 0.8rem;
+
+    .info {
+      margin-right: 0;
+      font-size: 0.95rem;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  .game-status {
+    padding: 0.8rem;
+
+    .info {
+      font-size: 0.9rem;
+    }
+  }
+}
